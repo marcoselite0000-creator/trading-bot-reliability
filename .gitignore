@@ -1,0 +1,20 @@
+# Credenciais — NUNCA versionar
+*.env
+.env*
+chaves.json
+config/chaves.json
+*secret*
+*credential*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Estado local
+*.log
+pulso/
+dados/
